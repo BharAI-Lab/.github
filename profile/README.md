@@ -42,29 +42,6 @@ We build open, reproducible, and production-aware AI – from **self-supervised 
 
 ---
 
-## 🏗️ Featured System Archetypes
-
-> These are representative types of systems you’ll find (or will soon find) in this organisation.
-
-### ⚖️ GDPR-Aware Legal & Compliance Assistants
-- RAG assistants over legal & regulatory text  
-- Source-grounded answers with citations and rich evaluation metrics  
-- Automated reporting workflows for compliance and risk teams  
-
-### 🚗 Driver Monitoring & Safety-Critical Perception
-- Self-supervised ViT backbones for in-cabin monitoring  
-- Detection of rare distraction behaviours with heavy class imbalance  
-- Architectures optimised for latency and reliability in real environments  
-
-### 📊 Predictive Analytics & Decision Support
-- End-to-end ML pipelines (e.g. hotel cancellation prediction, risk scoring)  
-- Automated feature engineering, scoring services, and BI-ready outputs  
-- SQL and database design for robust analytical operations
-
-As repositories are made public, this section will link to concrete projects with code, configs, and trained baselines.
-
----
-
 ## 🧱 How We Build
 
 We treat research as a **software discipline**:
@@ -84,31 +61,6 @@ We treat research as a **software discipline**:
 4. **Ethics, Privacy & Compliance**
    - Strong focus on **data minimisation** and **GDPR alignment**  
    - Transparent notes on data sources, intended use, and limitations  
-
----
-
-## 🛠 Tech Stack
-
-**Core**
-- Python, (some) C++  
-- PyTorch, scikit-learn, Hugging Face ecosystem  
-- Vision: `timm`, `torchvision`, OpenCV  
-
-**Systems & MLOps**
-- Azure AI / Azure ML, Azure Container Apps, Functions  
-- GCP Cloud Run / Vertex AI (where appropriate)  
-- Docker, Kubernetes, GitHub Actions, MLflow / DVC  
-
-**Data & Analytics**
-- SQL (PostgreSQL, IBM Db2, others as needed)  
-- Pandas, Polars, data validation and profiling tools  
-
-Each repo aims to include:
-
-- `README` with end-to-end usage  
-- `environment.yml` / `requirements.txt`  
-- Scripts for data prep, training, evaluation, and inference  
-- Basic tests and linting (and ideally CI)  
 
 ---
 
